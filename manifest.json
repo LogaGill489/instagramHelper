@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "Instagram Pickler",
+    "version": "1.0.0",
+    "description": "A simple extension featuring the pickler when certain websites are opened.",
+    "default_icon": "resources/pickle.png",
+    "content_scripts": [
+        {
+            "matches": [
+                "*://instagram.com/*",
+                "*://*.instagram.com/*"
+                ],
+            "js": ["content.js"]
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": ["resources/*"],
+            "matches": ["<all_urls>"]
+        }
+    ]
+}
